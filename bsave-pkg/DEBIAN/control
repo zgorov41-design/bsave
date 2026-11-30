@@ -1,0 +1,11 @@
+Package: bsave
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: e2fsprogs, sudo, chattr, lsattr
+Maintainer: zgoro <zgorov41@gmail.com>
+Description: Protect files from deletion via chattr
+ Simple wrapper around chattr +i / -i to lock and unlock
+ files and directories against accidental rm -rf.
+
