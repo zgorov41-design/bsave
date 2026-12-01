@@ -28,7 +28,7 @@ case "$cmd" in
     lsattr "$path"
     ;;
   "")
-    echo "Using: $(basename "$0") {update|select <path>}" >&2
+    echo "Using: $(basename "$0") {save|unsave<path>}" >&2
     exit 1
     ;;
   *)
